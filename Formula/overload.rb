@@ -12,12 +12,12 @@ class Overload < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/latreon/overload/releases/download/v0.5.0/overload-aarch64-apple-darwin.tar.gz"
-      sha256 "c3b313b461d62aac4fe38ec968e298ddc981886b3b8ecda562cd9ac17e2cb508"
+      url "https://github.com/latreon/overload/releases/download/v0.6.0/overload-aarch64-apple-darwin.tar.gz"
+      sha256 "6d9cb2c0a32312129901d8bf65b494912dba2f6631b9869cf5ff900aec854927"
     end
     on_intel do
-      url "https://github.com/latreon/overload/releases/download/v0.5.0/overload-x86_64-apple-darwin.tar.gz"
-      sha256 "1993b266012c28fbf84c9bd15acac6976121ae86a8f8188dbbcd4f39e6d41eeb"
+      url "https://github.com/latreon/overload/releases/download/v0.6.0/overload-x86_64-apple-darwin.tar.gz"
+      sha256 "8c84df233f24fdfc23885e8cb687f7fadb01b163a348a595da313cef9e2ceb92"
     end
   end
 
